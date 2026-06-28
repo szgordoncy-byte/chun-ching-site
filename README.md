@@ -2,15 +2,23 @@
 
 這是俊清的個人網站。第一版是靜態網站，放在 `docs/`，適合用 GitHub Pages 發布。
 
+公開網址：
+
+```text
+https://szgordoncy-byte.github.io/chun-ching-site/
+```
+
 ## 檔案結構
 
 ```text
 .
+├── README.md
 ├── docs
 │   ├── content.json
 │   ├── index.html
 │   ├── script.js
 │   └── styles.css
+├── .gitignore
 └── huangchunching-unknown-design-20260628-144058.md
 ```
 
@@ -27,6 +35,17 @@
 - `links`：聯絡方式文字
 
 修改 `docs/content.json` 後，提交並推送到 GitHub，GitHub Pages 會更新網站。
+
+建議更新流程：
+
+```bash
+git status
+git add docs/content.json
+git commit -m "content: update site content"
+git push
+```
+
+推送後通常等待一小段時間，再重新整理公開網址即可看到更新。
 
 ## 如何本機預覽
 
