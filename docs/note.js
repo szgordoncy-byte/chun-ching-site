@@ -48,6 +48,36 @@ function renderNote(note, siteTitle) {
     const paragraphs = Array.isArray(note.body) ? note.body : [];
     body.innerHTML = paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("");
   }
+
+  renderComments(note);
+}
+
+function renderComments(note) {
+  const box = document.querySelector(".giscus-box");
+  const container = document.querySelector("[data-giscus-container]");
+  if (!box || !container) return;
+
+  box.querySelector("p")?.remove();
+  container.innerHTML = "";
+
+  const script = document.createElement("script");
+  script.src = "https://giscus.app/client.js";
+  script.async = true;
+  script.crossOrigin = "anonymous";
+  script.setAttribute("data-repo", "szgordoncy-byte/chun-ching-site");
+  script.setAttribute("data-repo-id", "R_kgDOTHhIkQ");
+  script.setAttribute("data-category", "General");
+  script.setAttribute("data-category-id", "DIC_kwDOTHhIkc4DAEyY");
+  script.setAttribute("data-mapping", "specific");
+  script.setAttribute("data-term", `note:${note.slug}`);
+  script.setAttribute("data-strict", "0");
+  script.setAttribute("data-reactions-enabled", "1");
+  script.setAttribute("data-emit-metadata", "0");
+  script.setAttribute("data-input-position", "bottom");
+  script.setAttribute("data-theme", "light");
+  script.setAttribute("data-lang", "zh-TW");
+
+  container.appendChild(script);
 }
 
 loadContent()

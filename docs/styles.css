@@ -434,6 +434,20 @@ h1 {
   max-width: 760px;
 }
 
+.giscus-box {
+  border-left-color: var(--green);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.giscus-box p {
+  margin-bottom: 0;
+}
+
+.giscus-frame {
+  width: 100%;
+  border: 0;
+}
+
 .footer {
   border-top: 1px solid var(--line);
   padding: 28px 0 42px;

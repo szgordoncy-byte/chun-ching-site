@@ -94,3 +94,24 @@ Folder: /docs
 ```
 
 第一階段目標是拿到可分享網址。自訂網域、留言、流量分析、完整登入後台會放在後續階段。
+
+## 留言功能
+
+Notes 單篇頁面已接上 Giscus。留言會對應到 GitHub Discussions 的 `General` 分類。
+
+Giscus 設定：
+
+```text
+repo: szgordoncy-byte/chun-ching-site
+repo-id: R_kgDOTHhIkQ
+category: General
+category-id: DIC_kwDOTHhIkc4DAEyY
+mapping: specific
+term: note:<note-slug>
+```
+
+如果留言區沒有正常顯示，請確認：
+
+1. Repo 是公開的。
+2. GitHub Discussions 已啟用。
+3. Giscus App 已安裝到這個 repo：`https://github.com/apps/giscus`
