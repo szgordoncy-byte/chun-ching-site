@@ -16,6 +16,8 @@ https://szgordoncy-byte.github.io/chun-ching-site/
 ├── docs
 │   ├── content.json
 │   ├── index.html
+│   ├── note.html
+│   ├── note.js
 │   ├── script.js
 │   └── styles.css
 ├── .gitignore
@@ -35,6 +37,27 @@ https://szgordoncy-byte.github.io/chun-ching-site/
 - `links`：聯絡方式文字
 
 修改 `docs/content.json` 後，提交並推送到 GitHub，GitHub Pages 會更新網站。
+
+Notes 目前支援獨立頁面。新增一篇筆記時，在 `notes` 陣列加入：
+
+```json
+{
+  "slug": "my-note-slug",
+  "title": "筆記標題",
+  "date": "2026-06-28",
+  "description": "一句話摘要",
+  "body": [
+    "第一段內容。",
+    "第二段內容。"
+  ]
+}
+```
+
+筆記網址會是：
+
+```text
+https://szgordoncy-byte.github.io/chun-ching-site/note.html?note=my-note-slug
+```
 
 建議更新流程：
 

@@ -57,9 +57,10 @@ function renderNotes(items) {
   container.innerHTML = items
     .map(
       (item) => `
-        <article class="card quiet">
+        <article class="card quiet note-preview">
           <h3>${item.title}</h3>
           <p>${item.description}</p>
+          <a class="text-link" href="note.html?note=${encodeURIComponent(item.slug)}">閱讀筆記</a>
         </article>
       `
     )
