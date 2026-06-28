@@ -15,6 +15,8 @@ https://szgordoncy-byte.github.io/chun-ching-site/
 ├── README.md
 ├── docs
 │   ├── content.json
+│   ├── admin.html
+│   ├── admin.js
 │   ├── index.html
 │   ├── note.html
 │   ├── note.js
@@ -37,6 +39,19 @@ https://szgordoncy-byte.github.io/chun-ching-site/
 - `links`：聯絡方式文字
 
 修改 `docs/content.json` 後，提交並推送到 GitHub，GitHub Pages 會更新網站。
+
+也可以用簡易內容管理頁產生新的 `content.json`：
+
+```text
+https://szgordoncy-byte.github.io/chun-ching-site/admin.html
+```
+
+這個管理頁是靜態工具，不會直接寫入 GitHub。使用流程是：
+
+1. 在管理頁編輯內容。
+2. 按「下載 content.json」或「複製 JSON」。
+3. 到 GitHub 更新 `docs/content.json`。
+4. Commit changes 後等待 GitHub Pages 部署。
 
 Notes 目前支援獨立頁面。新增一篇筆記時，在 `notes` 陣列加入：
 

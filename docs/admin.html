@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>內容管理｜俊清</title>
+    <meta name="description" content="俊清個人網站的內容管理工具。">
+    <link rel="stylesheet" href="styles.css">
+    <script src="admin.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header admin-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html">回到網站</a>
+        <a href="https://github.com/szgordoncy-byte/chun-ching-site/blob/main/docs/content.json">GitHub content.json</a>
+      </nav>
+
+      <div class="article-hero">
+        <p class="eyebrow">Admin</p>
+        <h1>內容管理</h1>
+        <p class="lead">編輯網站內容，產生新的 content.json。</p>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Content</p>
+            <h2>網站基本資料</h2>
+          </div>
+          <button class="admin-button secondary" type="button" data-action="reset">重新載入</button>
+        </div>
+
+        <div class="admin-grid">
+          <label>
+            網站標題
+            <input type="text" data-field="site.title">
+          </label>
+          <label>
+            網站描述
+            <textarea rows="3" data-field="site.description"></textarea>
+          </label>
+          <label>
+            開場標籤
+            <input type="text" data-field="intro.eyebrow">
+          </label>
+          <label>
+            開場文字
+            <textarea rows="4" data-field="intro.lead"></textarea>
+          </label>
+          <label>
+            聯絡方式
+            <textarea rows="3" data-field="links.message"></textarea>
+          </label>
+        </div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Now</p>
+            <h2>最近正在做的事</h2>
+          </div>
+          <button class="admin-button" type="button" data-add="now">新增</button>
+        </div>
+        <div class="admin-list" data-list="now"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>個人作品</h2>
+          </div>
+          <button class="admin-button" type="button" data-add="projects">新增</button>
+        </div>
+        <div class="admin-list" data-list="projects"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Notes</p>
+            <h2>想法與筆記</h2>
+          </div>
+          <button class="admin-button" type="button" data-add="notes">新增</button>
+        </div>
+        <div class="admin-list" data-list="notes"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Timeline</p>
+            <h2>近期更新</h2>
+          </div>
+          <button class="admin-button" type="button" data-add="timeline">新增</button>
+        </div>
+        <div class="admin-list" data-list="timeline"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-heading">
+          <div>
+            <p class="eyebrow">Export</p>
+            <h2>產生 content.json</h2>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-button secondary" type="button" data-action="copy">複製 JSON</button>
+            <button class="admin-button" type="button" data-action="download">下載 content.json</button>
+          </div>
+        </div>
+        <textarea class="json-output" rows="16" data-json-output spellcheck="false"></textarea>
+        <p class="admin-hint" data-admin-status>修改內容後，下載或複製 JSON，再更新 GitHub 的 docs/content.json。</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>俊清｜生活、感想與作品</p>
+    </footer>
+  </body>
+</html>
